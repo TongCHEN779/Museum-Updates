@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:46:17+00:00",
+  "generated_at": "2026-12-04T05:49:59+00:00",
   "museums": [
     {
       "id": "louisiana",
@@ -53,12 +53,6 @@
           "end": null
         },
         {
-          "title": "700 Nimes Road",
-          "url": "https://louisiana.dk/en/exhibition/700-nimes-road/",
-          "start": null,
-          "end": null
-        },
-        {
           "title": "C.B. Evans: Hyperlinks or…",
           "url": "https://louisiana.dk/en/exhibition/c-b-evans-hyperlinks-or/",
           "start": null,
@@ -67,6 +61,36 @@
         {
           "title": "Dreams have no title",
           "url": "https://louisiana.dk/en/exhibition/dreams-have-no-title/",
+          "start": null,
+          "end": null
+        },
+        {
+          "title": "700 Nimes Road",
+          "url": "https://louisiana.dk/en/exhibition/700-nimes-road/",
+          "start": null,
+          "end": null
+        },
+        {
+          "title": "Collection in the South Wing",
+          "url": "https://louisiana.dk/en/exhibition/collection-in-the-south-wing-2026/",
+          "start": null,
+          "end": null
+        },
+        {
+          "title": "Villa & North Wing",
+          "url": "https://louisiana.dk/en/exhibition/villa-and-north-wing-2026/",
+          "start": null,
+          "end": null
+        },
+        {
+          "title": "Jorn Gallery",
+          "url": "https://louisiana.dk/en/exhibition/jorn-rummet-2026/",
+          "start": null,
+          "end": null
+        },
+        {
+          "title": "The Concert Hall",
+          "url": "https://louisiana.dk/en/exhibition/the-concert-hall/",
           "start": null,
           "end": null
         },
@@ -81,34 +105,10 @@
           "url": "https://louisiana.dk/en/exhibition/giacometti-salen/",
           "start": null,
           "end": null
-        },
-        {
-          "title": "The Concert Hall",
-          "url": "https://louisiana.dk/en/exhibition/the-concert-hall/",
-          "start": null,
-          "end": null
-        },
-        {
-          "title": "Jorn Gallery",
-          "url": "https://louisiana.dk/en/exhibition/jorn-rummet-2026/",
-          "start": null,
-          "end": null
-        },
-        {
-          "title": "Villa & North Wing",
-          "url": "https://louisiana.dk/en/exhibition/villa-and-north-wing-2026/",
-          "start": null,
-          "end": null
-        },
-        {
-          "title": "Collection in the South Wing",
-          "url": "https://louisiana.dk/en/exhibition/collection-in-the-south-wing-2026/",
-          "start": null,
-          "end": null
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-03T04:46:17+00:00",
+      "checked_at": "2026-12-04T05:49:59+00:00",
       "changes": [
         {
           "date": "2026-11-15",
@@ -216,7 +216,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-03T04:46:17+00:00",
+      "checked_at": "2026-12-04T05:49:59+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -280,8 +280,8 @@
           "end": null
         },
         {
-          "title": "Textilskolen x Glyptoteket:",
-          "url": "https://glyptoteket.com/whats-on/calender/textilskolen-x-glyptoteket",
+          "title": "A Divine Christmas Dinner at the Glyptotek",
+          "url": "https://glyptoteket.com/whats-on/calender/a-divine-christmas-dinner",
           "start": null,
           "end": null
         },
@@ -299,7 +299,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-03T04:46:17+00:00",
+      "checked_at": "2026-12-04T05:49:59+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -381,7 +381,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-03T04:46:17+00:00",
+      "checked_at": "2026-12-04T05:49:59+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -512,7 +512,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-03T04:46:17+00:00",
+      "checked_at": "2026-12-04T05:49:59+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -527,13 +527,13 @@
       "tickets_url": "https://shop.aros.dk/en/ticket/",
       "exhibitions_url": "https://www.aros.dk/en/exhibitions/",
       "hours": {
-        "thu": "10:00-20:00",
         "fri": "10:00-20:00",
         "sat": "09:00-17:00",
         "sun": "09:00-17:00",
         "mon": "closed",
         "tue": "10:00-20:00",
-        "wed": "10:00-20:00"
+        "wed": "10:00-20:00",
+        "thu": "10:00-20:00"
       },
       "prices": [
         {
@@ -629,7 +629,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-03T04:46:17+00:00",
+      "checked_at": "2026-12-04T05:49:59+00:00",
       "changes": [],
       "parse_missing": []
     }
