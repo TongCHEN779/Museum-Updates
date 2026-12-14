@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:48:48+00:00",
+  "generated_at": "2026-12-14T22:12:27+00:00",
   "museums": [
     {
       "id": "louisiana",
@@ -34,11 +34,7 @@
           "amount_dkk": 0
         }
       ],
-      "offers": [
-        {
-          "title": "Children/young adults under 18\tfree entry"
-        }
-      ],
+      "offers": [],
       "exhibitions": [
         {
           "title": "Remedios Varo",
@@ -107,8 +103,8 @@
           "end": null
         }
       ],
-      "scrape_status": "ok",
-      "checked_at": "2026-12-13T19:48:48+00:00",
+      "scrape_status": "partial",
+      "checked_at": "2026-12-14T22:12:27+00:00",
       "changes": [
         {
           "date": "2026-11-15",
@@ -119,7 +115,10 @@
           "text": "新优惠：Children/young adults under 18\tfree entry"
         }
       ],
-      "parse_missing": []
+      "parse_missing": [
+        "开放时间",
+        "票价"
+      ]
     },
     {
       "id": "smk",
@@ -300,7 +299,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-13T19:48:48+00:00",
+      "checked_at": "2026-12-14T22:12:27+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -381,10 +380,14 @@
           "end": null
         }
       ],
-      "scrape_status": "ok",
-      "checked_at": "2026-12-13T19:48:48+00:00",
+      "scrape_status": "partial",
+      "checked_at": "2026-12-14T22:12:27+00:00",
       "changes": [],
-      "parse_missing": []
+      "parse_missing": [
+        "开放时间",
+        "票价",
+        "展览"
+      ]
     },
     {
       "id": "natmus",
@@ -513,7 +516,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-13T19:48:48+00:00",
+      "checked_at": "2026-12-14T22:12:27+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -528,13 +531,13 @@
       "tickets_url": "https://shop.aros.dk/en/ticket/",
       "exhibitions_url": "https://www.aros.dk/en/exhibitions/",
       "hours": {
-        "sun": "09:00-17:00",
         "mon": "closed",
         "tue": "10:00-20:00",
         "wed": "10:00-20:00",
         "thu": "10:00-20:00",
         "fri": "10:00-20:00",
-        "sat": "09:00-17:00"
+        "sat": "09:00-17:00",
+        "sun": "09:00-17:00"
       },
       "prices": [
         {
@@ -552,6 +555,10 @@
         {
           "category": "Group ticket",
           "amount_dkk": 200
+        },
+        {
+          "category": "Companion ticket",
+          "amount_dkk": 0
         }
       ],
       "offers": [],
@@ -581,12 +588,6 @@
           "end": "2027-02-21"
         },
         {
-          "title": "Unruly - The Body in Punk",
-          "url": "https://www.aros.dk/en/exhibitions/unruly-the-body-in-punk/",
-          "start": "2026-10-03",
-          "end": "2027-02-21"
-        },
-        {
           "title": "Nina Beier & John Miller - The Populace",
           "url": "https://www.aros.dk/en/exhibitions/nina-beier-john-miller-the-populace/",
           "start": "2026-10-03",
@@ -599,8 +600,8 @@
           "end": "2027-08-22"
         },
         {
-          "title": "Paula Rego",
-          "url": "https://www.aros.dk/en/exhibitions/paula-rego/",
+          "title": "Paula Rego – Mirror, mirror…",
+          "url": "https://www.aros.dk/en/exhibitions/paula-rego-mirror-mirror/",
           "start": "2027-01-23",
           "end": "2027-08-22"
         },
@@ -630,7 +631,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-13T19:48:48+00:00",
+      "checked_at": "2026-12-14T22:12:27+00:00",
       "changes": [],
       "parse_missing": []
     }
