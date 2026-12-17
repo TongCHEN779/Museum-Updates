@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:53:16+00:00",
+  "generated_at": "2026-12-17T11:31:47+00:00",
   "museums": [
     {
       "id": "louisiana",
@@ -34,11 +34,7 @@
           "amount_dkk": 0
         }
       ],
-      "offers": [
-        {
-          "title": "Children/young adults under 18\tfree entry"
-        }
-      ],
+      "offers": [],
       "exhibitions": [
         {
           "title": "Remedios Varo",
@@ -107,8 +103,8 @@
           "end": null
         }
       ],
-      "scrape_status": "ok",
-      "checked_at": "2026-12-16T15:53:16+00:00",
+      "scrape_status": "partial",
+      "checked_at": "2026-12-17T11:31:47+00:00",
       "changes": [
         {
           "date": "2026-11-22",
@@ -119,7 +115,11 @@
           "text": "新优惠：Children/young adults under 18\tfree entry"
         }
       ],
-      "parse_missing": []
+      "parse_missing": [
+        "开放时间",
+        "票价",
+        "展览"
+      ]
     },
     {
       "id": "smk",
@@ -300,7 +300,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-16T15:53:16+00:00",
+      "checked_at": "2026-12-17T11:31:47+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -381,10 +381,14 @@
           "end": null
         }
       ],
-      "scrape_status": "ok",
-      "checked_at": "2026-12-16T15:53:16+00:00",
+      "scrape_status": "partial",
+      "checked_at": "2026-12-17T11:31:47+00:00",
       "changes": [],
-      "parse_missing": []
+      "parse_missing": [
+        "开放时间",
+        "票价",
+        "展览"
+      ]
     },
     {
       "id": "natmus",
@@ -512,10 +516,11 @@
           "end": null
         }
       ],
-      "scrape_status": "ok",
+      "scrape_status": "stale",
       "checked_at": "2026-12-16T15:53:16+00:00",
       "changes": [],
-      "parse_missing": []
+      "parse_missing": [],
+      "scrape_error": "no page could be fetched"
     },
     {
       "id": "aros",
@@ -528,13 +533,13 @@
       "tickets_url": "https://shop.aros.dk/en/ticket/",
       "exhibitions_url": "https://www.aros.dk/en/exhibitions/",
       "hours": {
-        "wed": "10:00-20:00",
         "thu": "10:00-20:00",
         "fri": "10:00-20:00",
         "sat": "09:00-17:00",
         "sun": "09:00-17:00",
         "mon": "09:00-17:00",
-        "tue": "09:00-17:00"
+        "tue": "09:00-17:00",
+        "wed": "09:00-17:00"
       },
       "prices": [
         {
@@ -628,10 +633,14 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-16T15:53:16+00:00",
+      "checked_at": "2026-12-17T11:31:47+00:00",
       "changes": [
         {
           "date": "2026-12-16",
+          "text": "开放时间有变化"
+        },
+        {
+          "date": "2026-12-17",
           "text": "开放时间有变化"
         }
       ],
