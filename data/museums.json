@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:33:26+00:00",
+  "generated_at": "2026-12-20T10:40:52+00:00",
   "museums": [
     {
       "id": "louisiana",
@@ -108,7 +108,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-19T10:33:26+00:00",
+      "checked_at": "2026-12-20T10:40:52+00:00",
       "changes": [
         {
           "date": "2026-11-22",
@@ -219,11 +219,10 @@
           "end": null
         }
       ],
-      "scrape_status": "stale",
-      "checked_at": "2026-12-18T11:04:26+00:00",
+      "scrape_status": "ok",
+      "checked_at": "2026-12-20T10:40:52+00:00",
       "changes": [],
-      "parse_missing": [],
-      "scrape_error": "no page could be fetched"
+      "parse_missing": []
     },
     {
       "id": "glyptoteket",
@@ -304,7 +303,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-19T10:33:26+00:00",
+      "checked_at": "2026-12-20T10:40:52+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -386,7 +385,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-19T10:33:26+00:00",
+      "checked_at": "2026-12-20T10:40:52+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -404,7 +403,6 @@
         "mon": "closed",
         "tue": "10:00-17:00",
         "wed": "10:00-17:00",
-        "fri": "10:00-17:00",
         "sat": "10:00-17:00",
         "sun": "10:00-17:00"
       },
@@ -515,16 +513,19 @@
           "end": null
         }
       ],
-      "scrape_status": "stale",
-      "checked_at": "2026-12-18T11:04:26+00:00",
+      "scrape_status": "ok",
+      "checked_at": "2026-12-20T10:40:52+00:00",
       "changes": [
         {
           "date": "2026-12-18",
           "text": "开放时间有变化"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "开放时间有变化"
         }
       ],
-      "parse_missing": [],
-      "scrape_error": "no page could be fetched"
+      "parse_missing": []
     },
     {
       "id": "aros",
@@ -537,13 +538,13 @@
       "tickets_url": "https://shop.aros.dk/en/ticket/",
       "exhibitions_url": "https://www.aros.dk/en/exhibitions/",
       "hours": {
-        "sat": "09:00-17:00",
         "sun": "09:00-17:00",
         "mon": "09:00-17:00",
         "tue": "09:00-17:00",
         "wed": "09:00-17:00",
         "thu": "closed",
-        "fri": "closed"
+        "fri": "closed",
+        "sat": "09:00-17:00"
       },
       "prices": [
         {
@@ -637,7 +638,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-19T10:33:26+00:00",
+      "checked_at": "2026-12-20T10:40:52+00:00",
       "changes": [
         {
           "date": "2026-12-16",
