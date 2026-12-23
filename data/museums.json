@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:30:58+00:00",
+  "generated_at": "2026-12-23T12:05:08+00:00",
   "museums": [
     {
       "id": "louisiana",
@@ -34,7 +34,11 @@
           "amount_dkk": 0
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "title": "Children/young adults under 18\tfree entry"
+        }
+      ],
       "exhibitions": [
         {
           "title": "Remedios Varo",
@@ -103,8 +107,8 @@
           "end": null
         }
       ],
-      "scrape_status": "partial",
-      "checked_at": "2026-12-22T12:30:58+00:00",
+      "scrape_status": "ok",
+      "checked_at": "2026-12-23T12:05:08+00:00",
       "changes": [
         {
           "date": "2026-12-16",
@@ -113,13 +117,13 @@
         {
           "date": "2026-12-19",
           "text": "新优惠：Children/young adults under 18\tfree entry"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "新优惠：Children/young adults under 18\tfree entry"
         }
       ],
-      "parse_missing": [
-        "开放时间",
-        "票价",
-        "展览"
-      ]
+      "parse_missing": []
     },
     {
       "id": "smk",
@@ -215,11 +219,10 @@
           "end": null
         }
       ],
-      "scrape_status": "stale",
-      "checked_at": "2026-12-21T12:47:36+00:00",
+      "scrape_status": "ok",
+      "checked_at": "2026-12-23T12:05:08+00:00",
       "changes": [],
-      "parse_missing": [],
-      "scrape_error": "no page could be fetched"
+      "parse_missing": []
     },
     {
       "id": "glyptoteket",
@@ -300,7 +303,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-22T12:30:58+00:00",
+      "checked_at": "2026-12-23T12:05:08+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -381,14 +384,10 @@
           "end": null
         }
       ],
-      "scrape_status": "partial",
-      "checked_at": "2026-12-22T12:30:58+00:00",
+      "scrape_status": "ok",
+      "checked_at": "2026-12-23T12:05:08+00:00",
       "changes": [],
-      "parse_missing": [
-        "开放时间",
-        "票价",
-        "展览"
-      ]
+      "parse_missing": []
     },
     {
       "id": "natmus",
@@ -514,8 +513,8 @@
           "end": null
         }
       ],
-      "scrape_status": "stale",
-      "checked_at": "2026-12-21T12:47:36+00:00",
+      "scrape_status": "ok",
+      "checked_at": "2026-12-23T12:05:08+00:00",
       "changes": [
         {
           "date": "2026-12-18",
@@ -526,8 +525,7 @@
           "text": "开放时间有变化"
         }
       ],
-      "parse_missing": [],
-      "scrape_error": "no page could be fetched"
+      "parse_missing": []
     },
     {
       "id": "aros",
@@ -540,13 +538,13 @@
       "tickets_url": "https://shop.aros.dk/en/ticket/",
       "exhibitions_url": "https://www.aros.dk/en/exhibitions/",
       "hours": {
-        "tue": "09:00-17:00",
         "wed": "09:00-17:00",
         "thu": "closed",
         "fri": "closed",
         "sat": "09:00-17:00",
         "sun": "09:00-17:00",
-        "mon": "09:00-17:00"
+        "mon": "09:00-17:00",
+        "tue": "09:00-17:00"
       },
       "prices": [
         {
@@ -640,7 +638,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-22T12:30:58+00:00",
+      "checked_at": "2026-12-23T12:05:08+00:00",
       "changes": [
         {
           "date": "2026-12-16",
