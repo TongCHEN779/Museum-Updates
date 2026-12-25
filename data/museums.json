@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:15:34+00:00",
+  "generated_at": "2026-12-25T12:00:10+00:00",
   "museums": [
     {
       "id": "louisiana",
@@ -108,7 +108,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-24T12:15:34+00:00",
+      "checked_at": "2026-12-25T12:00:10+00:00",
       "changes": [
         {
           "date": "2026-12-16",
@@ -220,7 +220,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-24T12:15:34+00:00",
+      "checked_at": "2026-12-25T12:00:10+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -303,7 +303,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-24T12:15:34+00:00",
+      "checked_at": "2026-12-25T12:00:10+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -385,7 +385,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-24T12:15:34+00:00",
+      "checked_at": "2026-12-25T12:00:10+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -514,7 +514,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-24T12:15:34+00:00",
+      "checked_at": "2026-12-25T12:00:10+00:00",
       "changes": [
         {
           "date": "2026-12-18",
@@ -538,13 +538,13 @@
       "tickets_url": "https://shop.aros.dk/en/ticket/",
       "exhibitions_url": "https://www.aros.dk/en/exhibitions/",
       "hours": {
-        "thu": "closed",
         "fri": "closed",
         "sat": "09:00-17:00",
         "sun": "09:00-17:00",
         "mon": "09:00-17:00",
         "tue": "09:00-17:00",
-        "wed": "09:00-17:00"
+        "wed": "09:00-17:00",
+        "thu": "closed"
       },
       "prices": [
         {
@@ -638,7 +638,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-24T12:15:34+00:00",
+      "checked_at": "2026-12-25T12:00:10+00:00",
       "changes": [
         {
           "date": "2026-12-16",
