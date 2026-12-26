@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:00:10+00:00",
+  "generated_at": "2026-12-26T11:31:54+00:00",
   "museums": [
     {
       "id": "louisiana",
@@ -108,7 +108,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-25T12:00:10+00:00",
+      "checked_at": "2026-12-26T11:31:54+00:00",
       "changes": [
         {
           "date": "2026-12-16",
@@ -220,7 +220,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-25T12:00:10+00:00",
+      "checked_at": "2026-12-26T11:31:54+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -303,7 +303,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-25T12:00:10+00:00",
+      "checked_at": "2026-12-26T11:31:54+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -385,7 +385,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-25T12:00:10+00:00",
+      "checked_at": "2026-12-26T11:31:54+00:00",
       "changes": [],
       "parse_missing": []
     },
@@ -403,6 +403,7 @@
         "mon": "closed",
         "tue": "10:00-17:00",
         "wed": "10:00-17:00",
+        "fri": "10:00-17:00",
         "sat": "10:00-17:00",
         "sun": "10:00-17:00"
       },
@@ -514,7 +515,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-25T12:00:10+00:00",
+      "checked_at": "2026-12-26T11:31:54+00:00",
       "changes": [
         {
           "date": "2026-12-18",
@@ -522,6 +523,10 @@
         },
         {
           "date": "2026-12-20",
+          "text": "开放时间有变化"
+        },
+        {
+          "date": "2026-12-26",
           "text": "开放时间有变化"
         }
       ],
@@ -538,7 +543,6 @@
       "tickets_url": "https://shop.aros.dk/en/ticket/",
       "exhibitions_url": "https://www.aros.dk/en/exhibitions/",
       "hours": {
-        "fri": "closed",
         "sat": "09:00-17:00",
         "sun": "09:00-17:00",
         "mon": "09:00-17:00",
@@ -638,7 +642,7 @@
         }
       ],
       "scrape_status": "ok",
-      "checked_at": "2026-12-25T12:00:10+00:00",
+      "checked_at": "2026-12-26T11:31:54+00:00",
       "changes": [
         {
           "date": "2026-12-16",
@@ -654,6 +658,10 @@
         },
         {
           "date": "2026-12-19",
+          "text": "开放时间有变化"
+        },
+        {
+          "date": "2026-12-26",
           "text": "开放时间有变化"
         }
       ],
